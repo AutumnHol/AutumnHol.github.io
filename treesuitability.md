@@ -10,7 +10,7 @@
 
 **Completed:** December 2026
 
-![Urban tree suitability analysis for Vancouver's Japantown showing potential planting areas based on proximity to streets and existing trees.](images/urban_tree_suitability.png)
+![Urban tree suitability analysis showing potential tree planting locations in Vancouver's Japantown neighborhood](images/treesuitability.png)
 
 *Interactive version, live as of December 2026: [Map Viewer Link Here]*
 
