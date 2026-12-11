@@ -10,7 +10,7 @@
 
 **Completed:** December 2026
 
-![Map showing waterfall locations and heights within Lake District National Park](images/lakedistrictfalls.png)
+![Map showing waterfall locations and heights in Lake District National Park](images/waterfalls.png)
 
 *Interactive version, live as of December 2026: [public map link]*
 
@@ -40,4 +40,4 @@ I would add hiking trails and visitor access points to better show how people ca
 
 ---
 
-[Back to all projects](index.html
+[Back to all projects](index.html)
